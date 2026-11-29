@@ -83,4 +83,4 @@ DB down test: all 5 requests got 500, and the server did not crash. After the DB
 - If there are many keys and all have same TTL, so they will expire at same time and can still stampede the server, Fix is TTL jitter which is random ness in TTL expiry time
 - Waiters still wait for 2 secs (db call) on expiry, Fix is serve stale while revalidate
 
-Write-up:
+Write-up: https://eonix11.github.io/posts/cache-stampede/
